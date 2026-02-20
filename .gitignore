@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+tareas.db
+node_modules/
+output.css
